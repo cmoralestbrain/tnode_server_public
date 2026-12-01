@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:06:13.250605+00:00",
-  "tag": "tnode-setup-v1.162.0",
+  "generatedAt": "2026-12-01T22:35:54.545616+00:00",
+  "tag": "tnode-setup-v1.163.0",
   "components": [
     {
       "id": "tnode-chat-sync",
@@ -12,7 +12,7 @@
     {
       "id": "tnode-config-sync",
       "kind": "daemon-embedded",
-      "version": "2.25.0",
+      "version": "2.26.0",
       "source": "scripts/tnode_config_sync.py"
     },
     {
@@ -62,7 +62,7 @@
     {
       "id": "@tbrain/openclaw-context-engine",
       "kind": "plugin-extension",
-      "version": "0.38.0",
+      "version": "0.39.0",
       "source": "extensions/tbrain-context-engine/"
     },
     {
